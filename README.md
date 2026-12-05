@@ -38,11 +38,6 @@ The project combines rule-based and statistical NLP techniques to provide multip
 - Gradio
 - Google Colab
 
-## Project Structure
-
-- `SlangSense_NLP_Intelligence_System.ipynb`: Main project notebook.
-- `README.md`: Project documentation.
-- `screenshots/`: Application and result screenshots (to be added).
 
 ## How to Run
 
