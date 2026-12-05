@@ -71,7 +71,7 @@ The current system uses rule-based and statistical approaches with a relatively 
 ![Text Transformation and Spelling Correction](TextTools.png)
 
 ### 4. Data Visualizations
-![SlangSense Data Visualizations](Visualizations.png)
+![SlangSense Data Visualizations](Visualization.png)
 
 
 ## Author
