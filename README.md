@@ -59,6 +59,21 @@ The current system uses rule-based and statistical approaches with a relatively 
 - Improve emotion and sarcasm detection.
 - Support additional languages.
 
+## Application Screenshots
+
+### 1. Main Interface
+![SlangSense Main Interface](MainInterface.png)
+
+### 2. Smart Analysis
+![Smart Analysis](SmartAnalysis.png)
+
+### 3. Text Tools
+![Text Transformation and Spelling Correction](TextTools.png)
+
+### 4. Data Visualizations
+![SlangSense Data Visualizations](Visualizations.png)
+
+
 ## Author
 
 Muqadas Imtiaz  
